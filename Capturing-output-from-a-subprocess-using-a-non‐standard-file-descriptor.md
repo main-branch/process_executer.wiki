@@ -1,8 +1,8 @@
-This script spawns a subprocess, redirecting the output from file descriptor 3 in the child process to the file "fd3.txt". The parent passes the redirected file descriptor to the child process in the environment variable `CUSTOM_FD`.
+This script spawns a subprocess, redirecting the output from file descriptor 3 in the child process the file "output.txt". The parent passes the redirected file descriptor to the child process in the environment variable `CUSTOM_FD`.
 
-The child process opens the file descriptor and writes the string "Child process writing to fd 3... DONE\n" using the file descriptor.
+The child process opens the file descriptor and writes the string "Child process writing to file descriptor 3... DONE\n" using the file descriptor.
 
-The parent process checks the file "fd3.txt" to make it contains the output from the child process.
+The parent process checks the file "output.txt" to make it contains the output from the child process.
 
 ```Ruby
 require 'fileutils'
